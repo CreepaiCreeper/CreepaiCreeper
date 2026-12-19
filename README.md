@@ -1,6 +1,6 @@
 <h1>Abuzer Gazder</h1>
-<h2><strong>Founder &amp; Lead Engineer at Operant Stack</strong><br>
-Building production Next.js web applications, PostgreSQL backends, and n8n AI workflow automations for startups and agencies.</h2>
+<h3><strong>Founder &amp; Lead Engineer at Operant Stack</strong><br>
+Building production Next.js web applications, PostgreSQL backends, and n8n AI workflow automations for startups and agencies.</h3>
 
 <hr>
 
