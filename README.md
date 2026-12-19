@@ -1,4 +1,4 @@
-<h2>Abuzar Gazdar</h2>
+<h2>Abuzer Gazder</h2>
 <p>Founder &amp; Lead Engineer at Operant Stack — Full-stack software engineer building production web applications, scalable APIs, and AI workflow automations for startups and agencies.</p>
 
 <h3>Focus Areas</h3>
@@ -16,6 +16,6 @@
 
 <h3>Connect</h3>
 <ul>
-  <li>LinkedIn: <a href="www.linkedin.com/in/abuzargazdar">Linkdin</a></li>
-  <li>X: <a href="https://x.com](https://x.com/AbuzarOperant">@AbuzarOperant</a></li>
+  <li>LinkedIn: <a href="www.linkedin.com/in/abuzargazdar">AbuzerGazder</a></li>
+  <li>X: <a href="https://x.com](https://x.com/AbuzarOperant">@AbuzerOperant</a></li>
 </ul>
